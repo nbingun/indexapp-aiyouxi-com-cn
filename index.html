@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 — 稳定入口与页面说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #faf8f5;
+            font-family: 'Segoe UI', 'PingFang SC', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.7;
+            color: #2c2c2c;
+            padding: 2rem 1.2rem;
+        }
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+        }
+
+        /* hero 区 */
+        .hero {
+            margin-bottom: 2.8rem;
+            padding: 2.4rem 2rem;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+            border-left: 6px solid #9f7aea;
+        }
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1f1f2b;
+            margin-bottom: 0.6rem;
+        }
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #5a5a66;
+            max-width: 680px;
+        }
+        .hero .sub a {
+            color: #6b46c1;
+            text-decoration: none;
+            border-bottom: 1px solid #cbb7f5;
+        }
+        .hero .sub a:hover {
+            background-color: #f0eaff;
+        }
+
+        /* 段落卡片 */
+        .section-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 2rem 2rem 2.2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02);
+        }
+        .section-card h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            color: #2d2d3f;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .section-card h2::before {
+            content: "▍";
+            color: #9f7aea;
+            font-size: 1.6rem;
+            line-height: 1;
+        }
+        .section-card p {
+            margin-bottom: 1rem;
+            color: #3d3d4a;
+        }
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 引用 / 提示框 */
+        .insight-box {
+            background: #f3effb;
+            border-left: 4px solid #7c5cbf;
+            padding: 1.2rem 1.6rem;
+            border-radius: 10px;
+            margin: 1.6rem 0 0.4rem;
+            font-size: 0.98rem;
+            color: #353545;
+        }
+        .insight-box strong {
+            color: #4c2d89;
+        }
+
+        /* 特点网格 */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin-top: 0.8rem;
+        }
+        .feature-item {
+            background: #f7f5fc;
+            padding: 1rem 1.2rem;
+            border-radius: 14px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            border: 1px solid #eae6f0;
+        }
+        .feature-item span {
+            font-weight: 600;
+            color: #4a2f7a;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* FAQ 摘要 */
+        .faq-item {
+            border-bottom: 1px solid #ece8f2;
+            padding: 1rem 0;
+        }
+        .faq-item:last-of-type {
+            border-bottom: none;
+        }
+        .faq-q {
+            font-weight: 600;
+            color: #2a1a4e;
+            margin-bottom: 0.3rem;
+        }
+        .faq-a {
+            color: #4b4b58;
+            font-size: 0.96rem;
+        }
+
+        /* 底部 */
+        .footer-note {
+            margin-top: 2.6rem;
+            padding: 1.8rem 2rem;
+            background: #ffffff;
+            border-radius: 18px;
+            text-align: center;
+            font-size: 0.92rem;
+            color: #5f5f6b;
+            border: 1px solid #edebf0;
+        }
+        .footer-note a {
+            color: #6b46c1;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .footer-note a:hover {
+            text-decoration: underline;
+        }
+
+        /* 响应式 */
+        @media (max-width: 640px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .hero {
+                padding: 1.6rem 1.2rem;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .section-card {
+                padding: 1.5rem 1.2rem;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+            .insight-box {
+                padding: 1rem 1.2rem;
+            }
+            .container {
+                max-width: 100%;
+            }
+        }
+        @media (min-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- hero -->
+    <div class="hero">
+        <h1>爱游戏 · 稳定入口</h1>
+        <div class="sub">
+            作为面向泛游戏爱好者的聚合页面，<a href="https://indexapp-aiyouxi.com.cn">爱游戏</a> 提供持续可用的访问路径与清晰的板块引导，帮助用户快速定位内容，减少跳转损耗。
+        </div>
+    </div>
+
+    <!-- 说明区：页面定位 -->
+    <div class="section-card">
+        <h2>页面说明</h2>
+        <p>本页并非游戏资源库或下载站，而是对“爱游戏”索引页的功能拆解与结构介绍。核心目标是在多样化的游戏信息环境中建立一个简洁、稳定的中转节点，使用户通过统一入口即可触达分类内容，避免频繁切换来源。</p>
+        <p>页面结构围绕导航效率设计：顶部索引、分区标题、折叠式内容列表，配合低视觉干扰的版式，降低认知负荷。适合作为书签页或常用启动面板。</p>
+        <div class="insight-box">
+            <strong>提示</strong> — 建议将 <a href="https://indexapp-aiyouxi.com.cn" style="color:#6b46c1; text-decoration:underline;">爱游戏</a> 添加至浏览器书签栏，以便日常快速调用。页面不依赖第三方脚本，打开即用。
+        </div>
+    </div>
+
+    <!-- 优势区 -->
+    <div class="section-card">
+        <h2>结构优势</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <span>稳定的固定入口</span>
+                域名与路径长期维护，不跟随活动页面变动，降低死链风险。
+            </div>
+            <div class="feature-item">
+                <span>分类前置</span>
+                主要板块在首屏展示，减少点击层级，适合快速浏览。
+            </div>
+            <div class="feature-item">
+                <span>轻量排版</span>
+                纯 HTML + CSS 实现，无框架依赖，加载迅速。
+            </div>
+            <div class="feature-item">
+                <span>信息密度适中</span>
+                不堆砌 banner 或弹窗，突出文字导航，避免干扰。
+            </div>
+        </div>
+        <p style="margin-top: 1.6rem; font-size: 0.95rem; color: #5a5a66;">以上特点使得该页面尤其适合作为游戏信息查找的起点，而非终点。</p>
+    </div>
+
+    <!-- 场景 / 使用说明 -->
+    <div class="section-card">
+        <h2>适用场景</h2>
+        <p>当你需要快速查找某款游戏的社区讨论、版本动态或关联内容，但又不希望被广告或无关推荐分散注意力时，<a href="https://indexapp-aiyouxi.com.cn">爱游戏</a> 的目录式结构可以提供一条简洁路径。页面内每个板块对应一类内容主题，点击即可跳转，无需二次搜索。</p>
+        <p>对于经常浏览多款游戏资讯的用户，将本页设为起始页或常用标签，能够节省反复输入地址的时间。同时，页面布局在手机与桌面端均保持可读性，适应不同设备。</p>
+        <div class="insight-box">
+            <strong>一点建议</strong> — 如果某个板块内容未完全加载，可尝试刷新页面；爱游戏入口本身不依赖缓存机制，始终返回最新结构。
+        </div>
+    </div>
+
+    <!-- FAQ 摘要 -->
+    <div class="section-card">
+        <h2>常见问题摘要</h2>
+        <div class="faq-item">
+            <div class="faq-q">Q：页面会频繁更换地址吗？</div>
+            <div class="faq-a">A：不会。当前域名及路径作为长期入口维护，除非重大调整，否则保持不变。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q：是否支持 RSS 或订阅功能？</div>
+            <div class="faq-a">A：本页为静态索引，不提供订阅。但你可以通过浏览器书签或主页设置实现类似效果。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q：移动端显示是否完整？</div>
+            <div class="faq-a">A：页面采用响应式设计，在手机浏览器上会自动调整间距与字号，所有链接均可正常使用。</div>
+        </div>
+        <div style="margin-top: 1.2rem; font-size: 0.92rem; color: #6b6b7a;">
+            更多细节可直接访问 <a href="https://indexapp-aiyouxi.com.cn" style="color:#6b46c1;">爱游戏</a> 页面查看。
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer-note">
+        <p style="margin-bottom: 0.6rem;">© 爱游戏 · 稳定入口说明页</p>
+        <p style="font-size: 0.85rem; color: #8a8a96;">内容仅作功能描述，不构成任何形式的推荐或保证。所有链接指向 <a href="https://indexapp-aiyouxi.com.cn">爱游戏</a> 同一域名。</p>
+    </div>
+
+</div>
+</body>
+</html>
